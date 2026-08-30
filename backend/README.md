@@ -1,16 +1,18 @@
 # ChangePilot AI Backend
 
-ChangePilot AI的Python与FastAPI后端。
+ChangePilot AI 的 Python 与 FastAPI 后端。
 
 ## 当前状态
 
-后端Python包已经初始化，尚未安装Web框架或实现API。
+已完成：
 
-## 运行环境
+- Python 3.12 与 uv 项目初始化；
+- FastAPI 及开发依赖安装；
+- 健康检查接口；
+- 基础自动化测试；
+- Ruff 代码格式化与检查。
 
-- Python 3.12
-- uv
+## 本地启动
 
-## 下一里程碑
-
-安装FastAPI和测试依赖，建立第一个健康检查接口。
+```powershell
+uv run fastapi dev src/changepilot/main.py
