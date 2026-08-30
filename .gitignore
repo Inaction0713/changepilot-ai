@@ -1,0 +1,34 @@
+# .env：真实密钥。
+# !.env.example：允许提交安全的配置模板。
+# .venv：Python依赖环境。
+# node_modules：前端依赖。
+# dist：前端构建产物。
+# 缓存和日志：可以重新生成，不属于源码。
+
+# 环境变量和密钥
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 运行数据
+uploads/
+pgdata/
+*.log
+
+# 编辑器和操作系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
