@@ -53,3 +53,11 @@ ChangePilot AI 是一个需求版本对比与影响分析工具。
 ## 当前里程碑
 
 实现确定性 PRD Diff，识别两版需求中的新增、删除和修改，并为该能力建立自动化测试。
+
+## 项目文档
+
+- [面试版 Checklist](docs/面试版Checklist.md)：每天执行时查看的唯一总控清单。
+- [AI Agent 工程师能力地图](docs/AI-Agent工程师能力地图.md)：面试版完成后的长期学习与项目升级方向，当前暂不执行。
+- [Python 项目学习笔记](docs/Python项目学习笔记.md)：记录项目中真正使用过的 Python 知识。
+- [执行记录](docs/执行记录.md)：记录执行过的命令、结果和问题。
+- [Git 提交规范](docs/Git提交规范.md)：记录 Commit Message 的类型与使用规则。
