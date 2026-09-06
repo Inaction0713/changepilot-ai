@@ -6,6 +6,18 @@
 
 本文件不是当前每日执行清单。每天开始工作仍然只看 [`面试版Checklist.md`](./面试版Checklist.md)。
 
+配套能力清单：
+
+- [`AI-Agent转型20K+综合Checklist.md`](./checklists/AI-Agent转型20K+综合Checklist.md)：总路线、阶段顺序与求职验收门槛
+- [`Python后端基础学习Checklist.md`](./Python后端基础学习Checklist.md)
+- [`TypeScript基础学习Checklist.md`](./TypeScript基础学习Checklist.md)
+- [`前端基础与面试Checklist.md`](./前端基础与面试Checklist.md)
+- [`LLM应用与Agent开发Checklist.md`](./LLM应用与Agent开发Checklist.md)
+
+数据库、Linux、Docker、测试、安全、部署、产品和面试等专项清单，统一收录在 [`checklists`](./checklists/) 目录中。
+
+这些文档用于发现和补齐知识缺口，不替代每日项目任务，也不要求在继续 ChangePilot 前全部完成。
+
 ## 使用规则
 
 1. 面试版完成前，不因为本文件中的未完成项切换当前任务。
